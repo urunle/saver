@@ -1,3 +1,4 @@
+
 # روزِ من · ADHD Daily Timeline
 
 A small Persian-first, native Android daily planner. One black screen contains the selected day, a protected/edit toggle, a 24-hour ruler and task cards. The app works entirely offline and requests **zero Android permissions**.
@@ -117,3 +118,6 @@ Data lives only in the app-private `daily_timeline.db`. There are no accounts, a
 ## References and attribution
 
 The supplied screenshot informed the single-day structure. Daytile's public README and GPL-3.0-or-later license were reviewed as behavioral references; this application's source and assets were written/selected independently. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Vazirmatn v33.003 is bundled unmodified under the original SIL Open Font License 1.1 in `licenses/Vazirmatn-OFL.txt`.
+=======
+# saver
+ 331bdb8f9ef7817613ffcf4ecdfb1a829b7eee6a
