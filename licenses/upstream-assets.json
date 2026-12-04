@@ -1,0 +1,42 @@
+{
+  "app/src/main/res/font/vazirmatn_medium.ttf": {
+    "bytes": 122656,
+    "sha256": "b986623e4ddef10755e04be39f8ea7bcb1dc08bfe8dd0aa6af395736f256ad4a",
+    "url": "https://raw.githubusercontent.com/rastikerdar/vazirmatn/v33.003/fonts/ttf/Vazirmatn-Medium.ttf"
+  },
+  "app/src/main/res/font/vazirmatn_regular.ttf": {
+    "bytes": 122752,
+    "sha256": "b69fd4c680b8f3f225feabcc655a2c585d97627b8f5f5c0f9985e894069f3a56",
+    "url": "https://raw.githubusercontent.com/rastikerdar/vazirmatn/v33.003/fonts/ttf/Vazirmatn-Regular.ttf"
+  },
+  "gradle/wrapper/gradle-wrapper.jar": {
+    "bytes": 48462,
+    "sha256": "497c8c2a7e5031f6aa847f88104aa80a93532ec32ee17bdb8d1d2f67a194a9c7",
+    "url": "https://raw.githubusercontent.com/gradle/gradle/v9.6.0/gradle/wrapper/gradle-wrapper.jar"
+  },
+  "gradlew": {
+    "bytes": 8678,
+    "sha256": "e01b5c97892572c82405c02b96a3382379100e7d825ce7c48883d95c26928750",
+    "url": "https://raw.githubusercontent.com/gradle/gradle/v9.6.0/gradlew"
+  },
+  "gradlew.bat": {
+    "bytes": 2788,
+    "sha256": "4e193538b4ddccbee0c05d6383731b647945c146d16d8fe243b4ff716867896f",
+    "url": "https://raw.githubusercontent.com/gradle/gradle/v9.6.0/gradlew.bat"
+  },
+  "licenses/Gradle-Apache-2.0.txt": {
+    "bytes": 10174,
+    "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+    "url": "https://raw.githubusercontent.com/gradle/gradle/v9.6.0/LICENSE"
+  },
+  "licenses/Kotlin-Apache-2.0.txt": {
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "url": "https://raw.githubusercontent.com/JetBrains/kotlin/v2.2.10/license/LICENSE.txt"
+  },
+  "licenses/Vazirmatn-OFL.txt": {
+    "bytes": 4391,
+    "sha256": "17e355067c8284f47743a1ee3b1ef7ff684ff0601eda357f9353b10b3016ab31",
+    "url": "https://raw.githubusercontent.com/rastikerdar/vazirmatn/v33.003/OFL.txt"
+  }
+}
